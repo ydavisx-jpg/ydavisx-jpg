@@ -36,3 +36,4 @@
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | **[Pechincha](https://ydavisx-jpg.github.io/Pechincha/web/pechincha.html)** | Centralizador de promoções: coleta ofertas de grupos do Telegram, filtra por relevância e entrega alertas automáticos no WhatsApp via IA. | Python · Telethon · Cloudflare Tunnel · IA |
+| **[Smash Boss](https://ydavisx-jpg.github.io/Smash-Boss/)** | Site da Boss Smash Burger: página com jornada de rolagem animada, cardápio e integração com o Instagram da loja. | HTML · CSS · JavaScript · GSAP |
