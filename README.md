@@ -8,7 +8,6 @@
 <center>
 
 [![Linkedin](https://img.shields.io/badge/Linkedin-333333?style=for-the-badge&logo=linkedin&logoColor=blue)](https://www.linkedin.com/in/davi-augusto-325393263/)
-[![Dio](https://img.shields.io/badge/Dio-333333?style=for-the-badge&logo=salesforce&logoColor=blue)](https://www.dio.me/users/contatodaviaugustof14_66706)
 
 </center>
 
