@@ -1,4 +1,4 @@
-![](https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=120&section=header&text=Davi%20Augusto&fontSize=38&fontColor=ffffff&desc=Seguran%C3%A7a%20da%20Informa%C3%A7%C3%A3o%20%7C%20IAM%20%26%20Threat%20Intelligence&descSize=16&descAlignY=75)
+![Banner](banner.png)
 
 <p align="center">
   <a href="https://www.linkedin.com/in/davi-augusto-325393263/">
@@ -7,7 +7,7 @@
   <a href="mailto:daviaugustof14@hotmail.com">
     <img src="https://img.shields.io/badge/E--mail-0f2027?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/ydavisx-jpg/Pechincha">
+  <a href="https://ydavisx-jpg.github.io/Pechincha/web/pechincha.html">
     <img src="https://img.shields.io/badge/Pechincha-0f2027?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
