@@ -35,4 +35,4 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| **[Pechincha](https://github.com/ydavisx-jpg/Pechincha)** | Centralizador de promoções: coleta ofertas de grupos do Telegram, filtra por relevância e entrega alertas automáticos no WhatsApp via IA. [Ver o painel](https://ydavisx-jpg.github.io/Pechincha/web/pechincha.html) | Python · Telethon · Cloudflare Tunnel · IA |
+| **[Pechincha](https://github.com/ydavisx-jpg/Pechincha)** | Centralizador de promoções: coleta ofertas de grupos do Telegram, filtra por relevância e entrega alertas automáticos no WhatsApp via IA. | Python · Telethon · Cloudflare Tunnel · IA |
